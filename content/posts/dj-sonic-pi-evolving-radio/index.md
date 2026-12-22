@@ -99,11 +99,11 @@ There are two speeds of evolution:
   parents, from briefs where the key, tempo and mood are randomized, so the library doesn't
   collapse into one sound.
 
-This is where the LLM earns its place: it acts as the **producer**. The Python breeding is
-blind. It swaps parts and nudges numbers without knowing anything about music. That's fine for
+This is where the LLM comes in: it does its best to work as a **producer**. The Python
+breeding is blind. It swaps parts and nudges numbers without knowing anything about music. That's fine for
 small steps, but it's how you end up with a bassline from one track fighting the chords of
-another, or a mix where everything is loud at once. A model writing the child knows the craft
-that a person producing the track would apply:
+another, or a mix where everything is loud at once. A model writing the child at least knows
+the rules a person producing the track would follow:
 
 - **arrangement**: phrases of 8 and 16 bars, an intro that leaves room for the DJ to mix in,
   a build that creates tension, a drop that pays it off, a breakdown to breathe;
@@ -117,8 +117,10 @@ that a person producing the track would apply:
 
 Each genre has a short guide in the prompt describing these conventions, and the model gets
 it along with the parents. It doesn't always get it right, so every track still goes through
-automatic checks and the render. But the musical judgment, the part that makes a track sound
-*produced* rather than generated, comes from the model.
+automatic checks and the render. Let me be clear, though: knowing the rules isn't the same as
+having the ear. A human producer who really knows these genres is far better at this than any
+model. The LLMs are a stand-in that can work every night, for a cent or two a track, and their
+work only gets better with people listening and voting.
 
 ### A radio, not a tournament
 
@@ -154,12 +156,12 @@ trade-off, and the shares are the first thing I'll tune once real votes come in.
 
 ## Music is for humans
 
-Here's the part I care about most. The models can write a track that's in key, well arranged
-and properly mixed. What they can't do is feel it. Music is made for people, and whether a
+Here's the part I care about most. On a good night, the models write a track that's in key,
+reasonably arranged and decently mixed. What they can't do is feel it. Music is made for people, and whether a
 track works comes down to one thing no model can measure: **does it move your body?**
 
 That's the job no algorithm can do here, and it's why the crowd sits at the center of the loop.
-The LLMs are the producers, but **you are the ones who decide where the music goes**:
+The LLMs do their best in the studio, but **you are the ones who decide where the music goes**:
 
 - **listen**: every minute someone spends on the stream is what this whole thing is for;
 - **vote**: one `!up` or one `!down bass` in the chat is a real signal. It decides which tracks
