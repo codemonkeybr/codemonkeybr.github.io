@@ -19,7 +19,6 @@
     <text x="70" y="176">votes · YouTube chat → !up/!down</text>
     <text x="70" y="199">compiler · genome → Sonic Pi code</text>
     <text x="70" y="222">nightly job · asks the LLMs</text>
-    <text x="70" y="245">command center · stats, health</text>
   </g>
 
   <!-- stage -->

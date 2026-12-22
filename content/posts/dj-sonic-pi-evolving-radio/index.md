@@ -67,7 +67,7 @@ it gets a post of its own next.
 
 Everything runs in Docker on a single modest machine at home.
 
-![Architecture: the brain container (conductor, population, votes, compiler, nightly job, command center) sends compiled code to the stage container (Sonic Pi, JACK, ffmpeg), which streams video to MediaMTX and on to YouTube. Once a night, the brain asks LLMs on Ollama Cloud for new genomes and checks each one on a separate render container before publishing it. Votes come back from the YouTube chat.](architecture.svg)
+![Architecture: the brain container (conductor, population, votes, compiler, nightly job) sends compiled code to the stage container (Sonic Pi, JACK, ffmpeg), which streams video to MediaMTX and on to YouTube. Once a night, the brain asks LLMs on Ollama Cloud for new genomes and checks each one on a separate render container before publishing it. Votes come back from the YouTube chat.](architecture.svg)
 
 - **stage** is the audio side. A headless Sonic Pi 3.2 server runs one master clock that
   ticks bar by bar. Every track is a set of loops that sync to that clock, so a new track always
@@ -79,11 +79,8 @@ Everything runs in Docker on a single modest machine at home.
   there once and measured before it can join the library: loudness, true peak, silence, and
   whether there's actually a low end. If it fails, the measurements go back to the model for
   one fix. If it fails again, the genome is discarded.
-- A **watchdog** sends me a Telegram message if the clock stops, the audio goes silent, or the
-  stream stalls. A **command center** web page shows what's playing, why it was picked, health,
-  uptime, the trending tracks and how much the LLMs cost this month.
 
-Speaking of cost: the first scheduled night generated and published 31 tracks for **$0.73** in
+As for cost: the first scheduled night generated and published 31 tracks for **$0.73** in
 total. Most were written by `deepseek-v4.1-flash`, plus one "hero" track by `kimi-k3.1-pro`,
 during off-peak hours when deepseek costs half.
 
