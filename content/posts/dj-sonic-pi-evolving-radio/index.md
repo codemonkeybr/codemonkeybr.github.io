@@ -1,9 +1,9 @@
 +++
 date = '2026-12-22T10:00:00-06:00'
 draft = false
-title = 'DJ Sonic Pi: an Electric Sheep for Electronic Music'
+title = 'Flocktronic: an Electric Sheep for Electronic Music'
 description = 'A 24/7 radio where LLMs compose techno, trance and dubstep as genomes, Sonic Pi plays them live, and the chat votes on what survives and breeds.'
-tags = ['dj-sonic-pi', 'sonic-pi', 'generative-music', 'llm', 'self-hosted']
+tags = ['flocktronic', 'sonic-pi', 'generative-music', 'llm', 'self-hosted']
 ShowToc = true
 TocOpen = true
 +++
@@ -24,9 +24,17 @@ you get evolution steered by taste.
 For a while now I've wanted to know what that loop sounds like when the sheep are songs. This
 post is about the project I built to find out.
 
+I'm not the first to ask. In 2012, [DarwinTunes](https://en.wikipedia.org/wiki/DarwinTunes), a
+research project at Imperial College London,
+[showed](https://pmc.ncbi.nlm.nih.gov/articles/PMC3409751/) that listeners alone can evolve
+music: almost 7,000 people rated short loops over about 2,500 generations, and the loops turned
+into music people liked. Quickly at first, then more slowly. What I wanted to add on top of that
+idea is full tracks with an arrangement, models that know a bit about producing, and a radio you
+can leave on all day.
+
 ## The idea
 
-**DJ Sonic Pi** is a 24/7 radio stream of electronic music (techno, trance and dubstep for now)
+**Flocktronic** is a 24/7 radio stream of electronic music (techno, trance and dubstep for now)
 where:
 
 - every track is a **genome**: a compact JSON description of a song. Tempo, key, chord
@@ -38,6 +46,9 @@ where:
 - the YouTube chat votes: `!up` for the whole track, or `!down bass` if it's just the bassline
   that's bad;
 - liked tracks play more often and become parents, and disliked ones leave the rotation.
+
+The name comes from Electric Sheep's flock. It started as "DJ Sonic Pi", but Sonic Pi is just the
+engine. The point is the crowd.
 
 The overlay on the stream shows what's playing, which part of the song you're in ("BUILD, drop
 in 6 bars"), the live score, and who composed it: "composed by deepseek-v4.1-flash", or "bred by
@@ -97,7 +108,8 @@ There are two speeds of evolution:
 - **Once a night**, the LLMs get the best-rated pairs as JSON, with their per-part ratings, and
   write a child that keeps what people liked. They also write **immigrants**: tracks with no
   parents, from briefs where the key, tempo and mood are randomized, so the library doesn't
-  collapse into one sound.
+  collapse into one sound. DarwinTunes saw progress slow down after its first few hundred
+  generations, and fresh blood is my bet for keeping it moving.
 
 This is where the LLM comes in: it does its best to work as a **producer**. The Python
 breeding is blind. It swaps parts and nudges numbers without knowing anything about music. That's fine for
@@ -176,7 +188,7 @@ human choices, made over time, by people who were simply enjoying it.
 ## Where it is now
 
 The stream runs 24/7 on my machine today. The YouTube channel is
-[@DjSonicPi](https://www.youtube.com/@DjSonicPi), and the public live goes up as soon as
+[Flocktronic](https://www.youtube.com/channel/UCU1JcE7ODMrMzMKYfUKXD6A), and the public live goes up as soon as
 YouTube enables streaming on it. The votes so far came from synthetic voters and from me, and
 I'm curious and a bit nervous to see what a real crowd does to it.
 

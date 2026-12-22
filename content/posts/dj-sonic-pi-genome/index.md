@@ -1,14 +1,14 @@
 +++
 date = '2026-12-22T10:30:00-06:00'
 draft = false
-title = "Inside a Track's DNA: the DJ Sonic Pi Genome"
+title = "Inside a Track's DNA: the Flocktronic Genome"
 description = 'How a song becomes a few KB of JSON that LLMs can write, crowds can breed, and a compiler turns into live Sonic Pi code. And how you might write your own one day.'
-tags = ['dj-sonic-pi', 'sonic-pi', 'generative-music', 'llm']
+tags = ['flocktronic', 'sonic-pi', 'generative-music', 'llm']
 ShowToc = true
 TocOpen = true
 +++
 
-In the [previous post]({{< relref "dj-sonic-pi-evolving-radio" >}}) I introduced DJ Sonic Pi, a
+In the [previous post]({{< relref "dj-sonic-pi-evolving-radio" >}}) I introduced Flocktronic, a
 24/7 radio where every track is a genome, LLMs write new ones every night, and the chat's votes
 decide what survives and breeds. Like Electric Sheep, but for techno, trance and dubstep.
 
