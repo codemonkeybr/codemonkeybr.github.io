@@ -22,7 +22,7 @@ anyway. One up-arrow while you get coffee. Multiply it by thousands of people an
 you get evolution steered by taste.
 
 For a while now I've wanted to know what that loop sounds like when the sheep are songs. This
-post is about the project I built to find out. It isn't public yet (more on that at the end).
+post is about the project I built to find out.
 
 ## The idea
 
@@ -152,22 +152,31 @@ half as often. The clock gives the hits a protected share, the way a radio has a
 That's the trade-off I want for something people listen to for hours, but it is a
 trade-off, and the shares are the first thing I'll tune once real votes come in.
 
-## Where it is now, and how you can help
+## Music is for humans
+
+Here's the part I care about most. The models can write a track that's in key, well arranged
+and properly mixed. What they can't do is feel it. Music is made for people, and whether a
+track works comes down to one thing no model can measure: **does it move your body?**
+
+That's the job no algorithm can do here, and it's why the crowd sits at the center of the loop.
+The LLMs are the producers, but **you are the ones who decide where the music goes**:
+
+- **listen**: every minute someone spends on the stream is what this whole thing is for;
+- **vote**: one `!up` or one `!down bass` in the chat is a real signal. It decides which tracks
+  come back, which ones become parents, and which ones leave the rotation;
+- **contribute** (in the future): tweak a genome whose hats are too busy or whose bass sits in
+  the wrong octave, write your own track and send it in as an immigrant, or, if you produce
+  techno, trance or dubstep, tell me what's wrong with my genre guides.
+
+Just like Electric Sheep, no single person designs the music. It's the sum of many small
+human choices, made over time, by people who were simply enjoying it.
+
+## Where it is now
 
 The stream runs 24/7 on my machine today. The YouTube channel is
 [@DjSonicPi](https://www.youtube.com/@DjSonicPi), and the public live goes up as soon as
 YouTube enables streaming on it. The votes so far came from synthetic voters and from me, and
 I'm curious and a bit nervous to see what a real crowd does to it.
 
-I'm going to open-source the whole thing soon. The part where I'd love help is the music
-itself:
-
-- **tweak a genome**: if a track's hats are too busy or the bass is in the wrong octave, it's
-  a few characters of JSON;
-- **write your own genome**, by hand or with your favourite model, and submit it as an
-  immigrant;
-- **genre guides**: the prompts include a short guide per genre. If you produce techno, trance
-  or dubstep, you can probably tell me what's wrong with mine.
-
-The next post walks through the genome format in detail, which is the place to start if any
-of that sounds fun.
+The next post walks through the genome format in detail: how a song fits in a few KB of JSON,
+and how two of them make a child.
