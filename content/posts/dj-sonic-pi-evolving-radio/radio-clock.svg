@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<rect x="0" y="0" width="1000" height="330" rx="10" fill="#f6f6f7"/>
+<text x="30" y="38" font-size="16" font-weight="bold" fill="#1a1a1a">500-track library, 600 songs, synthetic crowd (mean of 2 runs)</text>
+<rect x="640" y="52" width="14" height="14" rx="3" fill="#a65e00"/><text x="660" y="64" font-size="12" fill="#333">radio clock</text>
+<rect x="790" y="52" width="14" height="14" rx="3" fill="#1a4d8f"/><text x="810" y="64" font-size="12" fill="#333">plain Thompson</text>
+<text x="180.0" y="100" font-size="13" text-anchor="middle" fill="#1a1a1a">crowd taste, last 100 songs</text>
+<rect x="100" y="175.3" width="70" height="94.7" rx="4" fill="#a65e00"/>
+<text x="135" y="167.3" font-size="14" text-anchor="middle" fill="#1a1a1a">0.56</text>
+<rect x="190" y="168.2" width="70" height="101.8" rx="4" fill="#1a4d8f"/>
+<text x="225" y="160.2" font-size="14" text-anchor="middle" fill="#1a1a1a">0.60</text>
+<line x1="80" y1="270" x2="280" y2="270" stroke="#999"/>
+<text x="500.0" y="100" font-size="13" text-anchor="middle" fill="#1a1a1a">plays of the #1 track</text>
+<rect x="420" y="129.1" width="70" height="140.9" rx="4" fill="#a65e00"/>
+<text x="455" y="121.1" font-size="14" text-anchor="middle" fill="#1a1a1a">29</text>
+<rect x="510" y="194.7" width="70" height="75.3" rx="4" fill="#1a4d8f"/>
+<text x="545" y="186.7" font-size="14" text-anchor="middle" fill="#1a1a1a">16</text>
+<line x1="400" y1="270" x2="600" y2="270" stroke="#999"/>
+<text x="820.0" y="100" font-size="13" text-anchor="middle" fill="#1a1a1a">distinct tracks played</text>
+<rect x="740" y="175.2" width="70" height="94.8" rx="4" fill="#a65e00"/>
+<text x="775" y="167.2" font-size="14" text-anchor="middle" fill="#1a1a1a">251</text>
+<rect x="830" y="128.7" width="70" height="141.3" rx="4" fill="#1a4d8f"/>
+<text x="865" y="120.7" font-size="14" text-anchor="middle" fill="#1a1a1a">374</text>
+<line x1="720" y1="270" x2="920" y2="270" stroke="#999"/>
+<text x="500" y="305" font-size="12" text-anchor="middle" fill="#555">Same taste either way. The clock brings the favourites back about twice as often, and explores less.</text>
+</svg>
