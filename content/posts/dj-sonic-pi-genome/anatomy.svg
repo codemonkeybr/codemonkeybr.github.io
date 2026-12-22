@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <rect x="0" y="0" width="1000" height="430" rx="10" fill="#f6f6f7"/>
+
+  <rect x="30" y="30" width="940" height="370" rx="12" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="50" y="62" font-size="17" font-weight="bold" fill="#1a1a1a">genome  "Night Shift"</text>
+  <text x="950" y="62" font-size="13" text-anchor="end" fill="#555">schema v2 · ~6 KB of JSON</text>
+
+  <!-- meta -->
+  <rect x="50" y="85" width="200" height="290" rx="8" fill="#f1f1f1" stroke="#777" stroke-width="1.5"/>
+  <text x="150" y="112" font-size="15" font-weight="bold" text-anchor="middle" fill="#1a1a1a">meta</text>
+  <g font-size="12" fill="#333">
+    <text x="65" y="140">id, name</text>
+    <text x="65" y="162">origin:</text>
+    <text x="75" y="181">llm · immigrant</text>
+    <text x="75" y="200">crossover · mutation</text>
+    <text x="75" y="219">human</text>
+    <text x="65" y="244">parents, generation</text>
+    <text x="65" y="266">model (the author)</text>
+    <text x="65" y="288">prompt_version</text>
+    <text x="65" y="330">seed</text>
+  </g>
+
+  <!-- globals -->
+  <rect x="270" y="85" width="210" height="290" rx="8" fill="#eaf2ff" stroke="#1a4d8f" stroke-width="2"/>
+  <text x="375" y="112" font-size="15" font-weight="bold" text-anchor="middle" fill="#1a1a1a">globals</text>
+  <g font-size="12" fill="#333">
+    <text x="285" y="140">genre   techno</text>
+    <text x="285" y="162">bpm     126</text>
+    <text x="285" y="184">key     A minor</text>
+    <text x="285" y="206">swing   0.06</text>
+    <text x="285" y="234">progression</text>
+    <text x="295" y="253">i (4 bars)</text>
+    <text x="295" y="272">VI (2) · VII (2)</text>
+    <text x="285" y="300">master</text>
+    <text x="295" y="319">compressor</text>
+    <text x="295" y="338">reverb</text>
+  </g>
+
+  <!-- tracks -->
+  <rect x="500" y="85" width="230" height="290" rx="8" fill="#fff4e6" stroke="#a65e00" stroke-width="2"/>
+  <text x="615" y="112" font-size="15" font-weight="bold" text-anchor="middle" fill="#1a1a1a">tracks (10)</text>
+  <g font-size="12" fill="#333">
+    <text x="515" y="140">name, role</text>
+    <text x="515" y="162">source: synth | sample</text>
+    <text x="515" y="184">rhythm: grid | euclid</text>
+    <text x="515" y="206">notes: degrees, octave,</text>
+    <text x="525" y="225">relative to the chord</text>
+    <text x="515" y="247">fill (last bar)</text>
+    <text x="515" y="269">amp, pan, cutoff, hpf</text>
+    <text x="515" y="291">envelope, humanize</text>
+    <text x="515" y="313">pump (sidechain duck)</text>
+    <text x="515" y="335">fx (budgeted)</text>
+  </g>
+
+  <!-- sections -->
+  <rect x="750" y="85" width="200" height="290" rx="8" fill="#f1ecff" stroke="#5b3fa6" stroke-width="2"/>
+  <text x="850" y="112" font-size="15" font-weight="bold" text-anchor="middle" fill="#1a1a1a">sections (8)</text>
+  <g font-size="12" fill="#333">
+    <text x="765" y="140">name, bars</text>
+    <text x="765" y="162">which tracks play</text>
+    <text x="765" y="184">sweeps:</text>
+    <text x="775" y="203">a param from → to</text>
+    <text x="775" y="222">across the section</text>
+    <text x="765" y="256">intro 16 · groove 16</text>
+    <text x="765" y="275">build 8 · drop 32</text>
+    <text x="765" y="294">breakdown 16</text>
+    <text x="765" y="313">build2 8 · drop2 24</text>
+    <text x="765" y="332">outro 8</text>
+    <text x="765" y="356" fill="#555">= 128 bars, ~4 min</text>
+  </g>
+</svg>

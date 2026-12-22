@@ -61,7 +61,7 @@ vocabulary ("more acid", "bpm 140"), not what anyone typed.
 The second reason is evolution. You can't meaningfully cross over two Ruby programs. You *can*
 take the drums from one genome and the bassline from another, because both are described the
 same way. The genome is what makes the Electric Sheep loop possible, and
-it gets a post of its own next.
+it gets [a post of its own]({{< relref "dj-sonic-pi-genome" >}}).
 
 ## How it fits together
 
@@ -180,5 +180,5 @@ The stream runs 24/7 on my machine today. The YouTube channel is
 YouTube enables streaming on it. The votes so far came from synthetic voters and from me, and
 I'm curious and a bit nervous to see what a real crowd does to it.
 
-The next post walks through the genome format in detail: how a song fits in a few KB of JSON,
+The [next post]({{< relref "dj-sonic-pi-genome" >}}) walks through the genome format in detail: how a song fits in a few KB of JSON,
 and how two of them make a child.

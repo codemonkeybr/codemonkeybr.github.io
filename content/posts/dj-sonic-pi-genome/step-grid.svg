@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 426" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<rect x="0" y="0" width="1000" height="426" rx="10" fill="#f6f6f7"/>
+<text x="30" y="40" font-size="16" font-weight="bold" fill="#1a1a1a">one bar of "Night Shift", 16 steps</text>
+<text x="970" y="40" font-size="12" text-anchor="end" fill="#555">x = hit · . = rest</text>
+<text x="278.0" y="72" font-size="11" text-anchor="middle" fill="#1a1a1a">1</text>
+<text x="318.0" y="72" font-size="11" text-anchor="middle" fill="#999">2</text>
+<text x="358.0" y="72" font-size="11" text-anchor="middle" fill="#999">3</text>
+<text x="398.0" y="72" font-size="11" text-anchor="middle" fill="#999">4</text>
+<text x="438.0" y="72" font-size="11" text-anchor="middle" fill="#1a1a1a">5</text>
+<text x="478.0" y="72" font-size="11" text-anchor="middle" fill="#999">6</text>
+<text x="518.0" y="72" font-size="11" text-anchor="middle" fill="#999">7</text>
+<text x="558.0" y="72" font-size="11" text-anchor="middle" fill="#999">8</text>
+<text x="598.0" y="72" font-size="11" text-anchor="middle" fill="#1a1a1a">9</text>
+<text x="638.0" y="72" font-size="11" text-anchor="middle" fill="#999">10</text>
+<text x="678.0" y="72" font-size="11" text-anchor="middle" fill="#999">11</text>
+<text x="718.0" y="72" font-size="11" text-anchor="middle" fill="#999">12</text>
+<text x="758.0" y="72" font-size="11" text-anchor="middle" fill="#1a1a1a">13</text>
+<text x="798.0" y="72" font-size="11" text-anchor="middle" fill="#999">14</text>
+<text x="838.0" y="72" font-size="11" text-anchor="middle" fill="#999">15</text>
+<text x="878.0" y="72" font-size="11" text-anchor="middle" fill="#999">16</text>
+<text x="30" y="110" font-size="14" fill="#1a1a1a">kick</text>
+<text x="120" y="110" font-size="12" fill="#555">x... x...…</text>
+<rect x="263" y="86" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="303" y="86" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="343" y="86" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="383" y="86" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="423" y="86" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="463" y="86" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="503" y="86" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="543" y="86" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="583" y="86" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="623" y="86" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="663" y="86" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="703" y="86" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="743" y="86" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="783" y="86" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="823" y="86" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="863" y="86" width="32" height="34" rx="5" fill="#ececf0"/>
+<text x="30" y="156" font-size="14" fill="#1a1a1a">clap</text>
+<text x="120" y="156" font-size="12" fill="#555">.... x...…</text>
+<rect x="263" y="132" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="303" y="132" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="343" y="132" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="383" y="132" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="423" y="132" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="463" y="132" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="503" y="132" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="543" y="132" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="583" y="132" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="623" y="132" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="663" y="132" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="703" y="132" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="743" y="132" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="783" y="132" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="823" y="132" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="863" y="132" width="32" height="34" rx="5" fill="#ececf0"/>
+<text x="30" y="202" font-size="14" fill="#1a1a1a">hats</text>
+<text x="120" y="202" font-size="12" fill="#555">xxxx xxxx…</text>
+<rect x="263" y="178" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="303" y="178" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="343" y="178" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="383" y="178" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="423" y="178" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="463" y="178" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="503" y="178" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="543" y="178" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="583" y="178" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="623" y="178" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="663" y="178" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="703" y="178" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="743" y="178" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="783" y="178" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="823" y="178" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="863" y="178" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<text x="30" y="248" font-size="14" fill="#1a1a1a">openhat</text>
+<text x="120" y="248" font-size="12" fill="#555">..x. ..x.…</text>
+<rect x="263" y="224" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="303" y="224" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="343" y="224" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="383" y="224" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="423" y="224" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="463" y="224" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="503" y="224" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="543" y="224" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="583" y="224" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="623" y="224" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="663" y="224" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="703" y="224" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="743" y="224" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="783" y="224" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="823" y="224" width="32" height="34" rx="5" fill="#1a4d8f"/>
+<rect x="863" y="224" width="32" height="34" rx="5" fill="#ececf0"/>
+<text x="30" y="294" font-size="14" fill="#1a1a1a">perc</text>
+<text x="120" y="294" font-size="12" fill="#555">euclid(5, rot 3)</text>
+<rect x="263" y="270" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="303" y="270" width="32" height="34" rx="5" fill="#5b3fa6"/>
+<rect x="343" y="270" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="383" y="270" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="423" y="270" width="32" height="34" rx="5" fill="#5b3fa6"/>
+<rect x="463" y="270" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="503" y="270" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="543" y="270" width="32" height="34" rx="5" fill="#5b3fa6"/>
+<rect x="583" y="270" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="623" y="270" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="663" y="270" width="32" height="34" rx="5" fill="#5b3fa6"/>
+<rect x="703" y="270" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="743" y="270" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="783" y="270" width="32" height="34" rx="5" fill="#5b3fa6"/>
+<rect x="823" y="270" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="863" y="270" width="32" height="34" rx="5" fill="#ececf0"/>
+<text x="30" y="340" font-size="14" fill="#1a1a1a">bass</text>
+<text x="120" y="340" font-size="12" fill="#555">.xxx .xxx…</text>
+<rect x="263" y="316" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="303" y="316" width="32" height="34" rx="5" fill="#a65e00"/>
+<rect x="343" y="316" width="32" height="34" rx="5" fill="#a65e00"/>
+<rect x="383" y="316" width="32" height="34" rx="5" fill="#a65e00"/>
+<rect x="423" y="316" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="463" y="316" width="32" height="34" rx="5" fill="#a65e00"/>
+<rect x="503" y="316" width="32" height="34" rx="5" fill="#a65e00"/>
+<rect x="543" y="316" width="32" height="34" rx="5" fill="#a65e00"/>
+<rect x="583" y="316" width="32" height="34" rx="5" fill="#e4e4e8"/>
+<rect x="623" y="316" width="32" height="34" rx="5" fill="#a65e00"/>
+<rect x="663" y="316" width="32" height="34" rx="5" fill="#a65e00"/>
+<rect x="703" y="316" width="32" height="34" rx="5" fill="#a65e00"/>
+<rect x="743" y="316" width="32" height="34" rx="5" fill="#ececf0"/>
+<rect x="783" y="316" width="32" height="34" rx="5" fill="#a65e00"/>
+<rect x="823" y="316" width="32" height="34" rx="5" fill="#a65e00"/>
+<rect x="863" y="316" width="32" height="34" rx="5" fill="#a65e00"/>
+<text x="30" y="382" font-size="12" fill="#555">Grids are written in groups of four, like "x... x... x... x...": models miscount 16 characters, but they count groups of four fine.</text>
+</svg>
