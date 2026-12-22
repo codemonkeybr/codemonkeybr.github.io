@@ -99,6 +99,27 @@ There are two speeds of evolution:
   parents, from briefs where the key, tempo and mood are randomized, so the library doesn't
   collapse into one sound.
 
+This is where the LLM earns its place: it acts as the **producer**. The Python breeding is
+blind. It swaps parts and nudges numbers without knowing anything about music. That's fine for
+small steps, but it's how you end up with a bassline from one track fighting the chords of
+another, or a mix where everything is loud at once. A model writing the child knows the craft
+that a person producing the track would apply:
+
+- **arrangement**: phrases of 8 and 16 bars, an intro that leaves room for the DJ to mix in,
+  a build that creates tension, a drop that pays it off, a breakdown to breathe;
+- **harmony**: everything in key, a chord progression that fits the genre, a bassline and
+  melody that follow the chords instead of clashing with them;
+- **mix**: the kick and the bass each get their own space (the bass ducks out of the kick's
+  way, the pads and leads get their low end filtered), and nothing is buried or too loud;
+- **genre conventions**: four-on-the-floor kicks and rolling basslines for techno, long builds
+  and supersaw leads for trance, half-time drums and heavy wobble basses for dubstep, each at
+  its own tempo range.
+
+Each genre has a short guide in the prompt describing these conventions, and the model gets
+it along with the parents. It doesn't always get it right, so every track still goes through
+automatic checks and the render. But the musical judgment, the part that makes a track sound
+*produced* rather than generated, comes from the model.
+
 ### A radio, not a tournament
 
 My first version kept a fixed population of 60 tracks, like Electric Sheep's flock, and
