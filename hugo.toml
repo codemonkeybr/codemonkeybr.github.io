@@ -31,7 +31,7 @@ pygmentsUseClasses = true
 
   [params.profileMode]
     enabled = true
-    title = "codemonkeybr 🐒 💻 🇧🇷"
+    title = "codemonkeybr 🐒 💻 🇨🇦 🇧🇷"
     subtitle = "Dispatches from my ~/dev folder — no shared universe, no continuing plot."
     imageUrl = "https://github.com/codemonkeybr.png"
     imageTitle = "codemonkeybr"
