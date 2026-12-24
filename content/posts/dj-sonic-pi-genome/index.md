@@ -1,5 +1,6 @@
 +++
 date = '2026-12-22T10:30:00-06:00'
+lastmod = '2026-12-24T10:00:00-06:00'
 draft = false
 title = "Inside a Track's DNA: the Flocktronic Genome"
 description = 'How a song becomes a few KB of JSON that LLMs can write, crowds can breed, and a compiler turns into live Sonic Pi code. And how you might write your own one day.'
@@ -15,6 +16,9 @@ decide what survives and breeds. Like Electric Sheep, but for techno, trance and
 This post is about the genome itself: what's in it, why it looks the way it does, how it
 becomes sound, and how two of them make a child. If you'd like to contribute a track one day,
 this is the format you'd write.
+
+*Updated on December 24: the genome now has ties, triplets, per-section variants and
+per-bar effects. See [Loosening the grid](#loosening-the-grid).*
 
 ## Design goals
 
@@ -78,7 +82,8 @@ A track's sound **source** is either a Sonic Pi synth (`tb303`, `prophet`, `supe
 built-in sample (`bd_haus`, `drum_cymbal_closed`...), from a list I checked against Sonic
 Pi 3.2.2.
 
-The **rhythm** is a grid of 16, 32 or 64 steps, or a Euclidean rhythm (`pulses` spread evenly
+The **rhythm** is a grid of 16, 32 or 64 steps (one, two or four bars of 16ths; triplet
+grids came later, see below), or a Euclidean rhythm (`pulses` spread evenly
 over 16 steps, with a rotation). This is the drum part of "Night Shift", plus the bass:
 
 ![One bar of Night Shift on a 16-step grid: kick on the four beats, clap on 5 and 13, closed hats on every step, open hats on the off-beats, a Euclidean perc with 5 pulses, and a rolling tb303 bass that rests on each beat to leave room for the kick.](step-grid.svg)
@@ -109,6 +114,86 @@ section, like a filter opening during a build. Here's the full arrangement of "N
 I keep the arrangement per section instead of per bar on purpose. The compiled code stays small,
 and models reason about "intro, build, drop" much better than about bar 73.
 
+## Loosening the grid
+
+I only saw how rigid version 2 was when I tried to write one of my own Sonic Pi dubstep
+tracks as a genome. Four things in it simply didn't fit:
+
+- **Every note of a track had the same length.** One envelope per track, so a bassline that
+  holds the root for two beats and then plays two short notes was impossible.
+- **A track had one rhythm for the whole song.** The second drop could only differ from the
+  first by adding tracks, and there's a cap of 10.
+- **Effects were fixed.** The classic dubstep wobble that changes speed every bar (half a
+  beat, half a beat, a quarter, an eighth) couldn't be written.
+- **Everything was on 16ths.** No triplets.
+
+Those are exactly the details that make a track sound played instead of programmed. So the
+format grew four optional fields. A genome that uses none of them compiles to exactly the same
+code as before. I checked every genome in the library byte by byte, so nothing already on
+air changed its sound.
+
+### Ties
+
+A `-` in a grid holds the previous hit one more step. One string now sets both the rhythm and
+the note lengths:
+
+```json
+"rhythm": { "kind": "grid", "pattern": "x------- x--- x---" },
+"notes": { "degrees": [0, 2, 1], "octave": 1 }
+```
+
+That's a two-beat note and two one-beat notes. Only `x` counts as a hit, so the "riff must
+match the hits" rule from the lint still works unchanged.
+
+### Triplets
+
+A grid can set `"steps": 12` (triplet 8ths) or `"steps": 24` (triplet 16ths) per bar,
+written in groups of three, like `"x.x x.x x.x xxx"`. Triplet hats over a straight kick give
+that rolling, swung feel dubstep and halftime love.
+
+### Variants
+
+A track can carry up to three alternative rhythms, riffs or fills, and each section picks
+one:
+
+```json
+{ "name": "bass", "role": "bass",
+  "rhythm": { "kind": "grid", "pattern": "x... ..x. x... ...." },
+  "notes": { "degrees": [0, 0, 7], "octave": 1, "relative_to": "chord" },
+  "variants": [
+    { "rhythm": { "kind": "grid", "pattern": "x.x. ..x. x.xx ..x." },
+      "notes": { "degrees": [0, 7, 0, 0, 5, 3, 0], "octave": 1, "relative_to": "chord" } }
+  ] }
+```
+
+```json
+{ "name": "drop2", "bars": 16, "tracks": ["kick", "snare", "bass", "wobble"],
+  "variants": { "bass": 1 } }
+```
+
+So the second drop gets a busier bassline without spending a new track. When two genomes
+breed, the child's sections keep the variant choice of the parent they came from, just like
+their sweeps.
+
+### Per-bar effects
+
+An effect can list up to four values for a parameter, and they cycle bar by bar:
+
+```json
+"fx": [ { "name": "wobble", "params": { "cutoff_max": 100 },
+          "per_bar": { "phase": [0.5, 0.5, 0.25, 0.125] } } ]
+```
+
+This one took an experiment before it went in. Sonic Pi 3.2 can't change the rate of a
+wobble that's already running, so the compiler rebuilds that effect inside the loop, once
+per bar. I played it for about an hour on an off-air instance to check that it didn't fall behind
+the clock, cut notes at the bar line, or use more memory than a fixed wobble. It didn't.
+
+Did it help? I ran a blind test: four briefs, each written once with the old instructions and
+once with the new ones, loudness-matched and shuffled into A and B. I liked all four tracks
+written with the new fields, and two of the four without. Since December 24 the nightly
+tracks are written with them.
+
 ## From genome to sound
 
 A compiler turns the genome into Sonic Pi code. It's the **only** thing in the system that
@@ -116,7 +201,7 @@ writes code. A model never does, and neither does the chat.
 
 On the stage there's one master clock, a loop that fires a `:bar` cue with the bar number and
 the tempo. Each track becomes a `live_loop` that waits for that cue, works out where it is in
-the song, and schedules its 16 steps for that bar. A trimmed piece of the kick:
+the song, and schedules that bar's steps. A trimmed piece of the kick:
 
 ```ruby
 live_loop :p1_kick do
@@ -194,8 +279,9 @@ Daytime breeding happens in Python, between songs, and only when there are new v
   liked more for that role (weighted, not winner-takes-all). The sections are remapped so that
   each inherited track still enters and leaves where it did in its own parent.
 - **Mutation** makes one small change: tempo ±1-3 BPM, a volume, a filter, flipping one grid
-  step (never a downbeat), rotating a Euclidean rhythm, moving one note of a riff, an effect
-  parameter, swing. Sometimes (15%) it's a bigger one: moving the key to a neighbour on the
+  step (never a downbeat), rotating a Euclidean rhythm, moving one note of a riff, lengthening or
+  shortening a tied note, switching which variant a section plays, an effect parameter
+  (halving or doubling a wobble's rate, say), swing. Sometimes (15%) it's a bigger one: moving the key to a neighbour on the
   circle of fifths, changing a chord, swapping a synth, or moving a part an octave.
 
 Every child must pass exactly the same schema and lint as an LLM's genome, or it's retried.
@@ -204,6 +290,18 @@ The nightly LLM children work differently. The model gets both parents as JSON, 
 with their per-part ratings and the genre guide, and does its best to write a new track that
 keeps what people liked. That's where the bigger jumps come from. They're not always good
 ones, which is exactly why the crowd gets the last word.
+
+### Keeping the library varied
+
+After a few nights the library had developed habits. A third of the tracks used the same
+chord progression (i–VI–III–VII), and titles kept circling the same words: 17 had "Bloom"
+in them, 13 "Cathedral", 10 "Glass". The models weren't being lazy. My own instructions
+called that progression a strong choice, and they listened.
+
+Now the instructions have no favourite. Each brand-new track's brief names a progression,
+drawn so that the ones the library uses least come up most. Every brief also lists the
+library's most overused title words to avoid, and a new track whose title already exists
+is dropped.
 
 ## Writing your own, one day
 
