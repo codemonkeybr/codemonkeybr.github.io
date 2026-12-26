@@ -187,9 +187,8 @@ human choices, made over time, by people who were simply enjoying it.
 
 ## Where it is now
 
-The stream runs 24/7 on my machine today. The YouTube channel is
-[Flocktronic](https://www.youtube.com/channel/UCU1JcE7ODMrMzMKYfUKXD6A), and the public live goes up as soon as
-YouTube enables streaming on it. The votes so far came from synthetic voters and from me, and
+The stream is live 24/7 on YouTube, at
+[youtube.com/@Flocktronic/live](https://www.youtube.com/@Flocktronic/live). The votes so far came from synthetic voters and from me, and
 I'm curious and a bit nervous to see what a real crowd does to it.
 
 The [next post]({{< relref "dj-sonic-pi-genome" >}}) walks through the genome format in detail: how a song fits in a few KB of JSON,
